@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio das Vidrarias</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="badge">🔬 JOGO EDUCATIVO</div>
+      <h1>Desafio das Vidrarias</h1>
+      <p>Reconheça o material, descubra sua função e monte a trinca correta.</p>
+    </header>
+
+    <section id="home" class="screen active">
+      <div class="card intro">
+        <h2>Como jogar?</h2>
+        <p>Você terá três desafios. Observe as imagens, associe nomes e funções e resolva situações de laboratório.</p>
+        <ul>
+          <li>🟢 Fase 1 — Identifique a vidraria</li>
+          <li>🟡 Fase 2 — Descubra a função</li>
+          <li>🟠 Fase 3 — Monte a trinca</li>
+          <li>🔴 Fase 4 — Situações de laboratório</li>
+        </ul>
+        <button onclick="startGame()">Começar o jogo</button>
+      </div>
+    </section>
+
+    <section id="game" class="screen">
+      <div class="topbar">
+        <span id="phaseLabel">Fase 1</span>
+        <span>⭐ <b id="score">0</b> pontos</span>
+      </div>
+
+      <div class="progress"><div id="progressBar"></div></div>
+
+      <div id="questionArea"></div>
+
+      <div id="feedback" class="feedback"></div>
+      <button id="nextBtn" class="secondary hidden" onclick="nextQuestion()">Próxima</button>
+    </section>
+
+    <section id="result" class="screen">
+      <div class="card result">
+        <div class="trophy">🏆</div>
+        <h2>Desafio concluído!</h2>
+        <p class="final-score">Você fez <strong id="finalScore">0</strong> pontos.</p>
+        <p id="message"></p>
+        <button onclick="restartGame()">Jogar novamente</button>
+      </div>
+    </section>
+
+    <footer>
+      <small>Material didático baseado no conteúdo de funções das vidrarias fornecido pela professora.</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
